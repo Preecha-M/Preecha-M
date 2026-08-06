@@ -18,26 +18,24 @@ React · Vite · TypeScript
 PostgreSQL · MongoDB · Redis · Docker · Linux VPS · Cloudflare
 
 **AI / ML**
-TensorFlow · PyTorch · Claude API
+TensorFlow · PyTorch
 
 ---
 
 ## 🚀 Projects
 
-### [RiceCare (หมอข้าว)](https://github.com/Preecha-M/CPCS_Pro_Backend)
+### RiceCare (หมอข้าว)
 AI-powered chatbot for rice leaf disease diagnosis, built for Thai farmers and agricultural researchers.
 Includes a researcher dashboard for disease trend monitoring and data export.
-> 🌐 Live at [หมอข้าว.online](https://หมอข้าว.online)
 > 🏆 1st Place — Data Science & Analytics Track, AUCC 2026
 
 **Stack:** FastAPI · React · MongoDB · Docker
 
 ---
 
-### [Coffee Shop POS System](https://github.com/Preecha-M/pos-backend)
+### Coffee Shop POS System
 Full point-of-sale system deployed in production for a real café client.
 Handles orders, menu management, employee roles, promotions, and sales reporting.
-> 🌐 Live at [cspos.shop](https://cspos.shop)
 
 **Stack:** NestJS · TypeScript · PostgreSQL · JWT Auth
 
@@ -45,6 +43,5 @@ Handles orders, menu management, employee roles, promotions, and sales reporting
 
 ## 📫 Contact
 
-- Portfolio: [preecha.dev](https://preecha.dev)
 - GitHub: [@Preecha-M](https://github.com/Preecha-M)
 - Mail:preecha.sr@kkumail.com
